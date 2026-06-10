@@ -1,0 +1,101 @@
+body{
+    background-image: url(backs.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh; 
+    width: 100%;
+    color: aliceblue;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+    gap: 2px;
+
+}
+.navlinks{
+display: flex;
+ gap: 90px;
+ transform: translateX(-150px);
+}
+.logo{
+    font-family: Arial, Helvetica, sans-serif;
+font-size: large;
+font-size: 2em;
+font-weight: 700px;
+   transform: translateX(-350px); 
+   color: rgba(255, 0, 0, 0.753);
+}
+.navlinks a{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    text-decoration: none;
+    color: rgb(210, 218, 224);
+}
+.login{
+    text-decoration: none;
+    transform: translateX(350px);
+}
+.login a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(210, 218, 224);
+}
+.netflix-hero {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 0 8%; 
+  display: flex;
+  align-items: center; 
+  justify-content: flex-start; 
+
+}
+
+.hero-content {
+  max-width: 550px; 
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  color: #fff;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.highlight {
+  color: #e50914; 
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin: 0;
+}
+
+.cta-btn {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #b80710;
+  
+}
